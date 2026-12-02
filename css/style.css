@@ -221,3 +221,6 @@ label.note{display:flex;align-items:center;gap:8px}
 /* app (PWA) */
 [hidden]{display:none!important}
 .offline{background:#7a4b00;color:#fff;padding:8px var(--px);font-size:13px;text-align:center}
+.instbar{background:var(--navy);color:#fff;padding:10px var(--px);display:flex;gap:10px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:14px}
+.instbar .btn{border-color:#fff;color:#fff;background:transparent}.instbar .btn:hover{background:#fff;color:var(--navy)}
+.instbar .ib{color:#fff;font-size:22px;min-width:44px}

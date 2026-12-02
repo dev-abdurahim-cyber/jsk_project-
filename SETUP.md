@@ -62,7 +62,8 @@ Then open http://localhost:8000 in your browser. In Supabase, go to **Authentica
 
 ## Install as an app (PWA)
 JasKar can be installed on a phone like an app, with its own icon and full-screen window.
-- **Android (Chrome):** press **Install the app** in the footer (under Customer service), or open the browser menu and tap **Install app**.
+- **Install bar:** when a phone or computer can install the app, a bar at the top says "Get the JasKar app" with an **Install** button. Visitors can close it with × (it stays away for a week). There is also an **Install the app** link in the footer and in the phone menu.
+- **Android (Chrome):** press **Install** on the bar, or open the browser menu and tap **Install app**.
 - **iPhone (Safari only):** tap the Share button, then **Add to Home Screen**. The footer's **Install the app** link shows these steps.
 - **Instagram or Facebook in-app browsers cannot install.** Tell people to open the link in Chrome or Safari first.
 - **Offline:** the shop opens without internet and shows a notice. Ordering, login and booking always need internet.

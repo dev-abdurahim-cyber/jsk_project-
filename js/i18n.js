@@ -166,7 +166,10 @@ window.I18N = {
   "install_title": "INSTALL JASKAR",
   "install_ios": "On iPhone: tap the Share button, then “Add to Home Screen”. On Android: open the browser menu and tap “Install app” or “Add to Home screen”.",
   "off_msg": "You are offline. You can browse, but ordering and booking need internet.",
-  "e_offline": "No internet connection. Please try again when you are online."
+  "e_offline": "No internet connection. Please try again when you are online.",
+  "install_bar": "Get the JasKar app on your phone. It opens in one tap.",
+  "install_now": "INSTALL",
+  "install_later": "Not now"
  },
  "fr": {
   "nav_shop": "Boutique",
@@ -332,7 +335,10 @@ window.I18N = {
   "install_title": "INSTALLER JASKAR",
   "install_ios": "Sur iPhone : touchez le bouton Partager, puis « Sur l’écran d’accueil ». Sur Android : ouvrez le menu du navigateur et touchez « Installer l’application » ou « Ajouter à l’écran d’accueil ».",
   "off_msg": "Vous êtes hors ligne. Vous pouvez parcourir le site, mais commander et réserver nécessitent une connexion internet.",
-  "e_offline": "Pas de connexion internet. Réessayez une fois en ligne."
+  "e_offline": "Pas de connexion internet. Réessayez une fois en ligne.",
+  "install_bar": "Installez l’application JasKar sur votre téléphone. Elle s’ouvre en un geste.",
+  "install_now": "INSTALLER",
+  "install_later": "Plus tard"
  },
  "rw": {
   "nav_shop": "Isoko",
@@ -498,7 +504,10 @@ window.I18N = {
   "install_title": "SHYIRAMO JASKAR",
   "install_ios": "Kuri iPhone: kanda buto ya Share (Sangiza), hanyuma ukande “Add to Home Screen”. Kuri Android: fungura menu ya mushakisha ukande “Install app” cyangwa “Add to Home screen”.",
   "off_msg": "Nta interineti ufite. Ushobora kureba, ariko gutanga itegeko no gufata 1v1 bisaba interineti.",
-  "e_offline": "Nta interineti. Ongera ugerageze ukimara kuyibona."
+  "e_offline": "Nta interineti. Ongera ugerageze ukimara kuyibona.",
+  "install_bar": "Shyira porogaramu ya JasKar kuri telefoni yawe. Ifungurwa vuba.",
+  "install_now": "SHYIRAMO",
+  "install_later": "Si ubu"
  }
 };
 

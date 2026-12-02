@@ -334,10 +334,15 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") addEventListe
 let deferred = null;
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const iosLike = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-const instShow = () => { $("#instBtn").hidden = standalone || !(deferred || iosLike) };
+const instDismissed = () => Date.now() - ls.get("srkInstX", 0) < 7 * 864e5;
+const canInstall = () => !standalone && (deferred || iosLike);
+const instShow = () => { const c = canInstall(); $("#instBtn").hidden = !c; $("#instNav").hidden = !c; $("#instBar").hidden = !c || instDismissed() };
+async function instDo() { if (deferred) { deferred.prompt(); try { await deferred.userChoice } catch (e) { } deferred = null; instShow() } else gateShow(t("install_title"), t("install_ios"), []) }
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; instShow() });
 addEventListener("appinstalled", () => { deferred = null; instShow() });
-$("#instBtn").onclick = async () => { if (deferred) { deferred.prompt(); try { await deferred.userChoice } catch (e) { } deferred = null; instShow() } else gateShow(t("install_title"), t("install_ios"), []) };
+$("#instBtn").onclick = instDo; $("#instNow").onclick = instDo;
+$("#instNav").onclick = e => { e.preventDefault(); $("#nav").classList.remove("open"); $("#menu").setAttribute("aria-expanded", "false"); instDo() };
+$("#instX").onclick = () => { ls.set("srkInstX", Date.now()); instShow() };
 const offl = () => { $("#off").hidden = navigator.onLine };
 addEventListener("online", offl); addEventListener("offline", offl); offl(); instShow();
 
