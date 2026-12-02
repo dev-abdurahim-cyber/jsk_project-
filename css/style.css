@@ -217,3 +217,7 @@ label.note{display:flex;align-items:center;gap:8px}
 @media(max-width:560px){.stats{grid-template-columns:1fr}.stats div{border-left:0;border-top:1px solid var(--line);padding-left:0}.stats div:first-child{border-top:0}}
 .wm{display:block;width:100%;height:auto;margin:28px 0 8px;font:700 160px 'Barlow Condensed','Arial Narrow',Arial,sans-serif;fill:var(--fg);overflow:visible}
 .wm{max-width:min(100%,460px);margin-left:auto;margin-right:auto}
+
+/* app (PWA) */
+[hidden]{display:none!important}
+.offline{background:#7a4b00;color:#fff;padding:8px var(--px);font-size:13px;text-align:center}

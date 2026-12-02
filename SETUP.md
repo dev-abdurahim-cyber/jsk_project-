@@ -60,6 +60,15 @@ Then open http://localhost:8000 in your browser. In Supabase, go to **Authentica
 - **Products:** OWNER PANEL > PRODUCTS > ADD A PRODUCT. Set the name, price (RWF), colour, sizes (for example `S, M, L, XL`, or `M, L`) and choose a photo from your computer. Customers only see the sizes you set. Each colour is its own product (for example "Night Short, Black" and "Night Short, Cream").
 - **Photos** are stored in the Supabase bucket `product-images`, created by `update-4.sql`. Pictures are shrunk to 1200 px before upload.
 
+## Install as an app (PWA)
+JasKar can be installed on a phone like an app, with its own icon and full-screen window.
+- **Android (Chrome):** press **Install the app** in the footer (under Customer service), or open the browser menu and tap **Install app**.
+- **iPhone (Safari only):** tap the Share button, then **Add to Home Screen**. The footer's **Install the app** link shows these steps.
+- **Instagram or Facebook in-app browsers cannot install.** Tell people to open the link in Chrome or Safari first.
+- **Offline:** the shop opens without internet and shows a notice. Ordering, login and booking always need internet.
+- **Updates:** the site always loads the newest version when there is internet, so after you push a change, customers get it on their next visit. If you ever change `sw.js`, change `VERSION` in it too.
+- Files involved: `manifest.json`, `sw.js` and `assets/icons/`.
+
 ## If you already ran schema.sql before (existing project)
 Run `supabase/update-4.sql` in the SQL Editor. It is safe to run more than once, and it replaces the older migration_2.sql. The last row of the result is a checklist, and every number must be 1 or more. If the site says "Could not find the table public.slots", this update has not been run yet.
 

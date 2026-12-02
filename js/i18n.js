@@ -161,7 +161,12 @@ window.I18N = {
   "e_db": "The database update is not installed yet. Run supabase/update-4.sql in the Supabase SQL Editor (see SETUP.md).",
   "e_badlogin": "Wrong email or password.",
   "e_exists": "That email already has an account. Log in instead.",
-  "e_perm": "You don't have permission to do that."
+  "e_perm": "You don't have permission to do that.",
+  "install_btn": "Install the app",
+  "install_title": "INSTALL JASKAR",
+  "install_ios": "On iPhone: tap the Share button, then “Add to Home Screen”. On Android: open the browser menu and tap “Install app” or “Add to Home screen”.",
+  "off_msg": "You are offline. You can browse, but ordering and booking need internet.",
+  "e_offline": "No internet connection. Please try again when you are online."
  },
  "fr": {
   "nav_shop": "Boutique",
@@ -322,7 +327,12 @@ window.I18N = {
   "e_past": "Ce créneau est déjà passé.",
   "e_badlogin": "E-mail ou mot de passe incorrect.",
   "e_exists": "Cet e-mail a déjà un compte. Connectez-vous.",
-  "e_perm": "Vous n’avez pas la permission de faire cela."
+  "e_perm": "Vous n’avez pas la permission de faire cela.",
+  "install_btn": "Installer l’application",
+  "install_title": "INSTALLER JASKAR",
+  "install_ios": "Sur iPhone : touchez le bouton Partager, puis « Sur l’écran d’accueil ». Sur Android : ouvrez le menu du navigateur et touchez « Installer l’application » ou « Ajouter à l’écran d’accueil ».",
+  "off_msg": "Vous êtes hors ligne. Vous pouvez parcourir le site, mais commander et réserver nécessitent une connexion internet.",
+  "e_offline": "Pas de connexion internet. Réessayez une fois en ligne."
  },
  "rw": {
   "nav_shop": "Isoko",
@@ -483,7 +493,12 @@ window.I18N = {
   "e_past": "Ayo masaha yarenze.",
   "e_badlogin": "Imeri cyangwa ijambo ry’ibanga si byo.",
   "e_exists": "Iyo imeri isanzwe ifite konti. Injira.",
-  "e_perm": "Nta burenganzira ufite bwo kubikora."
+  "e_perm": "Nta burenganzira ufite bwo kubikora.",
+  "install_btn": "Shyiramo porogaramu",
+  "install_title": "SHYIRAMO JASKAR",
+  "install_ios": "Kuri iPhone: kanda buto ya Share (Sangiza), hanyuma ukande “Add to Home Screen”. Kuri Android: fungura menu ya mushakisha ukande “Install app” cyangwa “Add to Home screen”.",
+  "off_msg": "Nta interineti ufite. Ushobora kureba, ariko gutanga itegeko no gufata 1v1 bisaba interineti.",
+  "e_offline": "Nta interineti. Ongera ugerageze ukimara kuyibona."
  }
 };
 

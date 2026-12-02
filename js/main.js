@@ -10,6 +10,7 @@ const friendly = e => {
   if (/schema cache|public\.slots|public\.events|open_slots|play_code|colour|sizes/i.test(m)) return t("e_db");
   if (/bucket not found/i.test(m)) return "Photo storage is not set up yet. Run supabase/update-4.sql in the Supabase SQL Editor (see SETUP.md).";
   for (const [re, k] of ERRMAP) if (re.test(m)) return t(k);
+  if (!navigator.onLine || /failed to fetch|networkerror|load failed|network request failed/i.test(m)) return t("e_offline");
   if (/invalid login/i.test(m)) return t("e_badlogin"); if (/already (been )?registered/i.test(m)) return t("e_exists"); if (/row-level security|permission denied/i.test(m)) return t("e_perm");
   return m;
 };
@@ -327,6 +328,18 @@ document.addEventListener("langchange", () => {
   renderStatic(); shop(); bag(); evRender(); bk(); authMode(mode);
   if ($("#bkd").open) bkRender(); if ($("#acct").classList.contains("open")) acct(); confCheck();
 });
+
+/* ---------- app (PWA): saved copy for offline use, "Install the app" button, offline notice ---------- */
+if ("serviceWorker" in navigator && location.protocol !== "file:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => { }));
+let deferred = null;
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const iosLike = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const instShow = () => { $("#instBtn").hidden = standalone || !(deferred || iosLike) };
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; instShow() });
+addEventListener("appinstalled", () => { deferred = null; instShow() });
+$("#instBtn").onclick = async () => { if (deferred) { deferred.prompt(); try { await deferred.userChoice } catch (e) { } deferred = null; instShow() } else gateShow(t("install_title"), t("install_ios"), []) };
+const offl = () => { $("#off").hidden = navigator.onLine };
+addEventListener("online", offl); addEventListener("offline", offl); offl(); instShow();
 
 /* ---------- start ---------- */
 applyI18n(); renderStatic(); atStart(); queue();
